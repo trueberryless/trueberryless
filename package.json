@@ -37,19 +37,19 @@
     "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.63.0",
-    "@trivago/prettier-plugin-sort-imports": "6.0.2",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
     "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
-    "@vitest/coverage-v8": "^5.0.3",
-    "knip": "^6.39.0",
-    "oxlint": "^1.86.0",
-    "prettier": "3.9.9",
-    "prettier-plugin-astro": "1.1.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "knip": "^6.57.0",
+    "oxlint": "^1.99.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
     "tsx": "^4.7.1",
     "typescript": "^5.3.3",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   },
-  "packageManager": "pnpm@11.28.0"
+  "packageManager": "pnpm@12.6.0"
 }
